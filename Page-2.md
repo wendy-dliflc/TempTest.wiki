@@ -8,3 +8,10 @@ asdf
 * asdlgk;hlkhasdg
 * lkjlkj
 * * lkjkljlkj
+
+# This is the second section
+## header2a
+some text for header 2a
+
+## header2b 
+some text for header 2b
