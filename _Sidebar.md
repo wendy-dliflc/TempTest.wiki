@@ -1,3 +1,6 @@
 * [Section 1](https://github.com/wendy-dliflc/TempTest/wiki/Page-2#this-is-the-first-section)
+     * [Section 1a](https://github.com/wendy-dliflc/TempTest/wiki/Page-2#header1a)
+     * [Section 1b](https://github.com/wendy-dliflc/TempTest/wiki/Page-2#header1b)
 * [Section 2](https://github.com/wendy-dliflc/TempTest/wiki/Page-2#this-is-the-second-section)
-     * kjhkjh
+     * [Section 2a](https://github.com/wendy-dliflc/TempTest/wiki/Page-2#header2a)
+     * [Section 2b](https://github.com/wendy-dliflc/TempTest/wiki/Page-2#header2b-1)
